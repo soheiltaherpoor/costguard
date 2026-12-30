@@ -1,0 +1,4 @@
+interface:
+  display_name: CostGuard
+  short_description: Compare operating costs with explicit usage assumptions
+  default_prompt: Use $costguard to compare operating costs, usage scenarios and sustainable savings using explicit units, assumptions and evidence. Respond in my language.
